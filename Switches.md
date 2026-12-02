@@ -9,8 +9,8 @@
 * **ตาม [CISSP](https://www.isc2.org/certifications/cissp/cissp-student-glossary) :**
   > "Switches operate at Layer 2. A switch establishes a collision domain per port."  
 
-* **ตาม [Glossary](https://csrc.nist.gov/glossary/term/switch) :**
-  > "A device that channels incoming data from any of multiple input ports to the specific output port that will take the data toward its intended destination."  
+* **ตาม [Glossary](https://csrc.nist.gov/glossary/term/content_delivery_networks) :**
+  > "CDN (Content Delivery Network)."  
 
 ---
 
