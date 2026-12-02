@@ -9,7 +9,7 @@
 * **ตาม [CISSP](https://www.isc2.org/certifications/cissp/cissp-student-glossary#c) :**
   > "The User Datagram Protocol provides connectionless data transfer without error detection and correction."  
 
-* **ตาม [Glossary](https://csrc.nist.gov/glossary/term/user_datagram_protocol) :**
+* **ตาม [RFC 768](https://www.rfc-editor.org/info/rfc768/) :**
   > "This protocol provides a procedure for application programs to send messages to other programs with a minimum of protocol mechanism."  
 
 ---
