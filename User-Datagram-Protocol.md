@@ -10,7 +10,7 @@
   > "The User Datagram Protocol provides connectionless data transfer without error detection and correction."  
 
 * **ตาม [Glossary](https://csrc.nist.gov/glossary/term/user_datagram_protocol) :**
-  > "Abbreviations / Acronyms / Synonyms: UDP"  
+  > "This protocol provides a procedure for application programs to send messages to other programs with a minimum of protocol mechanism."  
 
 ---
 
