@@ -40,6 +40,6 @@ CCTV ทำหน้าที่ **ตรวจจับและตรวจส
 | No | Fullname | Student ID | Github Page |
 |:--:|:---------|:----------:|:-----------:|
 | 1 | Thanadol Onsri | 6730200162 | [thanadol23](https://thanadol23.github.io/Profile.html) |
-| 2 | xxxxx | xxxx | [xxxxx](xxxx) |
+| 2 | Peeranut | 6730200278 | [xxxxx](xxxx) |
 | 3 | Ruchirada Iamraksa | 6730200316 | [ruchiradai-alt](https://github.com/ruchiradai-alt/ruchiradai-alt.github.io/blob/main/Profile.md) |
-| 4 | xxxxx | xxxxx | [xxxxx](xxxxx) |
+| 4 | Naiyanan  | 6730200588 | [xxxxx](xxxxx) |
