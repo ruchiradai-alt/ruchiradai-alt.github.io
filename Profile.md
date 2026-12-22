@@ -18,4 +18,3 @@
 ![รูปของฉัน](./about-me.jpg)
 
 ---
-[**ruchiradai-alt**](https://github.com/ruchiradai-alt/ruchiradai-alt.github.io/blob/main/Profile.md)
