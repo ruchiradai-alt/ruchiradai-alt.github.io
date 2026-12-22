@@ -8,6 +8,6 @@
 **รหัสนิสิต:** [6730200316]
 
 ## 🎅 Christmas Card
-[เปิดการ์ดไฟล์ PNG](card.png)
+[เปิดการ์ดไฟล์ PNG](christmas.png)
 
 
