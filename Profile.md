@@ -121,7 +121,7 @@
 <h2>รูปของฉัน 🔗</h2>
 
 <p>
-    <a href="images/about-me.jpg" target="_blank">
+    <a href="/about-me.jpg" target="_blank">
         คลิกเพื่อดูรูปภาพของฉัน
     </a>
 </p>
