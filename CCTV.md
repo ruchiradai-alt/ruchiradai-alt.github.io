@@ -1,4 +1,3 @@
-
 ---
 title: Ruchirada Iamrak
 permalink: /CCTV.html
