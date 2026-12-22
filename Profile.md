@@ -117,12 +117,15 @@
 
         <hr>
 
-        <!-- รูปภาพ -->
-        <h2>รูปของฉัน 🔗</h2>
+        
+<h2>รูปของฉัน 🔗</h2>
 
-        <img src="profile.jpg"
-             alt="รูปโปรไฟล์ของฉัน"
-             class="profile-image">
+<p>
+    <a href="images/about-me.jpg" target="_blank">
+        คลิกเพื่อดูรูปภาพของฉัน
+    </a>
+</p>
+
 
     </div>
 
