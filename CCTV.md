@@ -41,5 +41,5 @@ CCTV ทำหน้าที่ **ตรวจจับและตรวจส
 |:--:|:---------|:----------:|:-----------:|
 | 1 | Thanadol Onsri | 6730200162 | [thanadol23](https://thanadol23.github.io/Profile.html) |
 | 2 | Pakawat Chavapattanagul | 6630250346 | [pakawat](https://ชื่อบัญชีเพื่อน2.github.io/) |
-| 3 | Ruchirada Iamraksa | 6730200316 | [ruchiradai-alt]((https://github.com/ruchiradai-alt/ruchiradai-alt.github.io/blob/main/Profile.md)) |
+| 3 | Ruchirada Iamraksa | 6730200316 | [ruchiradai-alt](https://github.com/ruchiradai-alt/ruchiradai-alt.github.io/blob/main/Profile.md) |
 | 4 | Nichakorn Chaichalong | 6630250567 | [nichakorn](https://ชื่อบัญชีเพื่อน4.github.io/) |
