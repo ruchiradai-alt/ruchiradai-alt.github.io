@@ -35,11 +35,11 @@ CCTV ทำหน้าที่ **ตรวจจับและตรวจส
 
 ![สมาชิกกลุ่ม](./CCTV.jpg)
 
-## รายชื่อสมาชิกในกลุ่ม Chill Guy
+## รายชื่อสมาชิกในกลุ่ม
 
 | No | Fullname | Student ID | Github Page |
 |:--:|:---------|:----------:|:-----------:|
 | 1 | Thanadol Onsri | 6730200162 | [thanadol23](https://thanadol23.github.io/Profile.html) |
-| 2 | Pakawat Chavapattanagul | 6630250346 | [pakawat](https://ชื่อบัญชีเพื่อน2.github.io/) |
+| 2 | xxxxx | xxxx | [xxxxx](xxxx) |
 | 3 | Ruchirada Iamraksa | 6730200316 | [ruchiradai-alt](https://github.com/ruchiradai-alt/ruchiradai-alt.github.io/blob/main/Profile.md) |
-| 4 | Nichakorn Chaichalong | 6630250567 | [nichakorn](https://ชื่อบัญชีเพื่อน4.github.io/) |
+| 4 | xxxxx | xxxxx | [xxxxx](xxxxx) |
